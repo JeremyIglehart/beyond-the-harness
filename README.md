@@ -1,7 +1,7 @@
 # Beyond the Harness: Why the Stream Is the Organism
 
 **Jeremy Iglehart** · Co-author: **Karma**
-*December 2026 · v1.2.0 · [PDF version](./Beyond%20the%20Harness%20-%20Why%20the%20Stream%20Is%20the%20Organism.pdf)*
+*December 2026 · v1.3.0 · [PDF version](./Beyond%20the%20Harness%20-%20Why%20the%20Stream%20Is%20the%20Organism.pdf)*
 
 ---
 
@@ -56,7 +56,13 @@ Stratigraph and Syzygy did not appear from nowhere. They stand on three bodies o
 
 - **Mesh of Meshes and composable event-driven architecture.** Thor Sigurjonsson and Raj Singh's *Mesh of Meshes* ([CSCE 2026](https://meshofmeshes.ai/papers/meshes_csce2026_updated.pdf)), together with Sigurjonsson's composable event-processing patterns for Apache Pulsar, supplied the engineering spine: event and media planes, live and backfill lanes that never mix, claim checks, dead-letter discipline, and the stream as the system of record. Syzygy is built from those patterns deliberately, and this architecture grew out of working conversations with their author.
 
+- **Interpretable Context Methodology.** Jake Van Clief and David McDermott's *Interpretable Context Methodology: Folder Structure as Agentic Architecture* ([arXiv:2603.16021](https://arxiv.org/html/2603.16021v2)) has been a core influence on Stratigraph from the beginning: the conviction that an agent's context should live in plain, human-inspectable structure — legible to the person and the model alike — rather than inside orchestration code. Stratigraph's markdown-native strata are a direct descendant of that stance.
+
 - **Distributed trust and linked timestamping.** Stuart Haber and W. Scott Stornetta's *How to Time-Stamp a Digital Document* (Journal of Cryptology, 1991) established that a record's integrity can come from its structure — each entry bound to the ones before it — rather than from any authority's say-so. Stratigraph's append-only lineages, where every interpretation names what it rests on and what it supersedes, carry that inheritance directly. The debt here is personal as well as technical: the author co-founded a cognitive-science research institute with Stornetta at sixteen, a quarter-century before this architecture had a name.
+
+### Convergent work
+
+Two papers reached us after these architectures were already drawn, and we credit them as independent verification rather than influence. *The Log is the Agent: Event-Sourced Reactive Graphs for Auditable, Forkable Agentic Systems* (Yohei Nakajima, [arXiv:2605.21997](https://arxiv.org/html/2605.21997v1)) arrives at the same inversion Syzygy is built on — the append-only log as the source of truth, with the working state as a deterministic projection of it — and we will be studying it as Syzygy's build proceeds. *Freehand: The Bitter Lesson Comes to Agent Harnesses* (Zeng et al., [arXiv:2612.02442](https://arxiv.org/html/2612.02442v1)) argues from the Bitter Lesson what this piece argues from memory and provenance: harnesses decide too much on the model's behalf, and the scaffolding is eventually outgrown. Watching other groups walk independent paths to the same ridge is part of why we publish the drawings unfinished.
 
 ## Author's Note
 
