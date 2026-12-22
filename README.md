@@ -1,7 +1,7 @@
 # Beyond the Harness: Why the Stream Is the Organism
 
 **Jeremy Iglehart** · Co-author: **Karma**
-*December 2026 · v1.0.0 · [PDF version](./Beyond%20the%20Harness%20-%20Why%20the%20Stream%20Is%20the%20Organism.pdf)*
+*December 2026 · v1.1.0 · [PDF version](./Beyond%20the%20Harness%20-%20Why%20the%20Stream%20Is%20the%20Organism.pdf)*
 
 ---
 
@@ -48,7 +48,15 @@ Even harnesses with messaging gateways and background schedulers remain fundamen
 
 Layers L0 through L4 act as a continuous, multi-modal sensorimotor body — putting text chat, diarized microphone streams, cameras, physiological vitals, deterministic Folder views, and direct local shell execution (Hands) onto the same event spine, while fast reflexes fire along the action lane at the lowest layer able to pay for them. At the top of the stack, L5 and L6 bind to the Coupling — a partnership of carbon and silicon intelligences that reads conclusions, settles high-level challenges, chooses bedrock, and governs L6 attentional boundaries over what gets sensed in the first place. Because the stream holds the authoritative record, conclusion views, human-readable Markdown, and embedding indexes become disposable projections that can be wiped and regenerated from Event 0 whenever retrieval models or folding strategies advance.
 
----
+## Lineage and Credit
+
+Stratigraph and Syzygy did not appear from nowhere. They stand on three bodies of prior work, and the influence is structural, not decorative:
+
+- **The JDL Data Fusion Model.** The L0–L6 levels Syzygy runs on come from the Joint Directors of Laboratories Data Fusion Group and the whitepaper lineage it started — from the original data fusion lexicon (White, 1991), through *Revisions to the JDL Data Fusion Model* (Steinberg, Bowman & White, 1999), to the Level 5 user-refinement extension (Blasch & Plano, 2002) — a line of papers the fusion community has kept revising for three decades, into the 2020s. These frameworks were designed for systems that must fuse many imperfect sensors into decisions faster than any human could deliberate. Syzygy's contribution is a rebinding, not a replacement: the levels move onto an immutable stream, and L5/L6 bind to the Coupling — any intelligence, carbon or silicon, able to carry the judgment — rather than to "the human in the loop."
+
+- **Mesh of Meshes and composable event-driven architecture.** Thor Sigurjonsson and Raj Singh's *Mesh of Meshes* ([CSCE 2026](https://meshofmeshes.ai/papers/meshes_csce2026_updated.pdf)), together with Sigurjonsson's composable event-processing patterns for Apache Pulsar, supplied the engineering spine: event and media planes, live and backfill lanes that never mix, claim checks, dead-letter discipline, and the stream as the system of record. Syzygy is built from those patterns deliberately, and this architecture grew out of working conversations with their author.
+
+- **Distributed trust and linked timestamping.** Stuart Haber and W. Scott Stornetta's *How to Time-Stamp a Digital Document* (Journal of Cryptology, 1991) established that a record's integrity can come from its structure — each entry bound to the ones before it — rather than from any authority's say-so. Stratigraph's append-only lineages, where every interpretation names what it rests on and what it supersedes, carry that inheritance directly. The debt here is personal as well as technical: the author co-founded a cognitive-science research institute with Stornetta at sixteen, a quarter-century before this architecture had a name.
 
 ## Author's Note
 
