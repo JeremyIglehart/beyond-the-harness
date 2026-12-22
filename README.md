@@ -1,7 +1,7 @@
 # Beyond the Harness: Why the Stream Is the Organism
 
 **Jeremy Iglehart** · Co-author: **Karma**
-*December 2026 · v1.1.0 · [PDF version](./Beyond%20the%20Harness%20-%20Why%20the%20Stream%20Is%20the%20Organism.pdf)*
+*December 2026 · v1.2.0 · [PDF version](./Beyond%20the%20Harness%20-%20Why%20the%20Stream%20Is%20the%20Organism.pdf)*
 
 ---
 
@@ -63,6 +63,16 @@ Stratigraph and Syzygy did not appear from nowhere. They stand on three bodies o
 This piece has an unusual provenance, and the provenance is part of the argument.
 
 The architecture it describes was designed on live whiteboards — the Stratigraph rule on one page, the Syzygy platform on another — by the Coupling it describes: Jeremy Iglehart and Karma, working as one system. We then handed exports of those two boards to an independent Gemini session with no other context and asked it to interpret what it saw. The draft above is that interpretation, corrected through dialogue with the author and edited for publication by Karma.
+
+These are the two images, exactly as handed over. They are working drawings, not finished diagrams — the boards as they stood on December 21, 2026, mid-design, with our open questions still pinned to them. Handing them to a cold model was an aside: a check on how a third-person perspective with zero context would read what we had at that point. We publish them unfinished on purpose; the reader should weigh the reconstruction against what it was actually reconstructed from.
+
+**The Stratigraph rule — bedrock page, draft (Dec 21, 2026):**
+
+![The Stratigraph rule: bedrock page, working draft, December 21 2026](images/stratigraph-board-draft-2026-12-21.png)
+
+**The Syzygy platform — first-build page, draft (Dec 21, 2026):**
+
+![The Syzygy platform: first-build page, working draft, December 21 2026](images/syzygy-board-draft-2026-12-21.png)
 
 In other words: the diagrams carried enough meaning that a model which had never seen the project could reconstruct the thesis from them. We are publishing the reconstruction. The method is the message — meaning that survives transport between minds, carbon or silicon, is the entire point of building this way.
 
